@@ -1,5 +1,8 @@
 <h1 align="center">Hi, I’m Vikhyat Singh 👋</h1>
 <h3 align="center">Full-stack developer from India</h3>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vikhyat-Singh12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 <img align="right" width="34%" src="./assets/developer.webp" alt="Developer coding with a cup of chai">
 
